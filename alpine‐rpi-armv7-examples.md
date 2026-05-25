@@ -46,6 +46,14 @@ sdram_freq=500
 over_voltage=2
 ```
 
+### I also recommend using a performance gov for the rpi2 by appending this to your:
+/boot/cmdline.txt
+
+```
+cpufreq.default_governor=performance
+```
+
+
 
 
 
