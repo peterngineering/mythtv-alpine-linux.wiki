@@ -6,7 +6,7 @@ To get started, Check that:
 
 * You have installed agetty:
 ```
-sudo apk add agetty
+apk add agetty
 ```
 
 * Your mythfrontend works manually already!
