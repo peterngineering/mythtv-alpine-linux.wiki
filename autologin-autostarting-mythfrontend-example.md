@@ -33,6 +33,7 @@ tty1::respawn:/sbin/agetty --autologin mythfrontend_user tty1 linux
 This script will:
  * Make sure it doesn't start mythfrontend except from the only linux tty1 enabled(don't worry no ssh session will start mythfrontend)
  * Make sure you have a network via (eth0 or wlan0) connection checks.
+    * Adjust eth0/wlan0 script to your devices or append 'net.ifnames=0' to /boot/cmdline.txt
  * Start mythfrontend in a loop after bypassing mariadb TLS checks.
 
   * Optionally it can enable debugging or other less often used exports.
