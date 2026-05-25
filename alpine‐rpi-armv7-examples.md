@@ -57,14 +57,13 @@ dtparam=audio=on
 
 ```
 and 
-
+```
 * add 'snd-bcm2835' to /etc/modules
 * add/append 'snd_bcm2835.enable_headphones=1' to /boot/cmdline.txt
+```
 
 
-Once you have the basic runtime deps installed you can use mythfrontend via console(noX) via:
-
-
+### Once you have the basic runtime deps installed you can use mythfrontend via console(noX) via:
 
 ```
 MARIADB_TLS_DISABLE_PEER_VERIFICATION=1 mythfrontend -platform eglfs --logpath=/tmp
