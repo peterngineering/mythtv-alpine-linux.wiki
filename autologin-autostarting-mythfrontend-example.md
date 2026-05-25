@@ -4,6 +4,11 @@ This is only way to do a  dedicated autologin mythfrontend setup. Another way wo
 
 To get started, Check that:
 
+* You have installed agetty:
+```
+sudo apk add agetty
+```
+
 * Your mythfrontend works manually already!
 
 * Your mythfrontend user is a Member of 'audio/video/input' groups
