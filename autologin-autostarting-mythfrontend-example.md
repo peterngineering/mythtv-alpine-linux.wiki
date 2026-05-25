@@ -31,7 +31,7 @@ tty1::respawn:/sbin/agetty --autologin mythfrontend_user tty1 linux
 
 ### Create a .profile for your user in its homedir with the following contents.
 This script will:
- * Make sure it doesn't start mythfrontend except from the only linux tty1 enabled(don't worry no ssh will start)
+ * Make sure it doesn't start mythfrontend except from the only linux tty1 enabled(don't worry no ssh session will start mythfrontend)
  * Make sure you have a network via (eth0 or wlan0) connection checks.
  * Start mythfrontend in a loop after bypassing mariadb TLS checks.
 
