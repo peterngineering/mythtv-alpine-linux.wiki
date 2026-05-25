@@ -15,7 +15,9 @@ sudo apk add agetty
 
 
 
-Then, change your /etc/inittab for tty1 and disabled all other ttys by commenting them out since this will be a dedicated mythfrontend setup.
+Then, change your /etc/inittab for tty1 and disable all other ttys by commenting them out.
+This will be a dedicated mythfrontend setup.
+
 /etc/inittab
 ```
 tty1::respawn:/sbin/agetty --autologin mythfrontend_user tty1 linux
